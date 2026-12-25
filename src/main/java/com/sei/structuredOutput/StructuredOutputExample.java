@@ -1,4 +1,4 @@
-package com.sei;
+package com.sei.structuredOutput;
 
 import dev.langchain4j.model.anthropic.AnthropicChatModel;
 import dev.langchain4j.service.AiServices;

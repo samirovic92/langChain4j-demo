@@ -1,4 +1,4 @@
-package com.sei;
+package com.sei.tools;
 
 import dev.langchain4j.agent.tool.Tool;
 

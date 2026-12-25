@@ -1,5 +1,6 @@
-package com.sei;
+package com.sei.agent;
 
+import com.sei.App;
 import dev.langchain4j.agentic.AgenticServices;
 import dev.langchain4j.model.anthropic.AnthropicChatModel;
 

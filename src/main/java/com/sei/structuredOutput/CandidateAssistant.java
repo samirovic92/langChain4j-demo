@@ -1,6 +1,5 @@
-package com.sei;
+package com.sei.structuredOutput;
 
-import dev.langchain4j.service.SystemMessage;
 import dev.langchain4j.service.UserMessage;
 
 public interface CandidateAssistant {

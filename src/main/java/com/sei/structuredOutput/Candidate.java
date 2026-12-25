@@ -1,4 +1,4 @@
-package com.sei;
+package com.sei.structuredOutput;
 
 import java.util.List;
 

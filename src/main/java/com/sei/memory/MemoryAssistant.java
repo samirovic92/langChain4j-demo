@@ -1,4 +1,4 @@
-package com.sei;
+package com.sei.memory;
 
 import dev.langchain4j.service.MemoryId;
 import dev.langchain4j.service.UserMessage;

@@ -1,12 +1,13 @@
-package com.sei;
+package com.sei.memory;
 
+import com.sei.App;
 import dev.langchain4j.memory.chat.MessageWindowChatMemory;
 import dev.langchain4j.model.anthropic.AnthropicChatModel;
 import dev.langchain4j.service.AiServices;
 
 public class ChatMemoryExample {
 
-    public static void main(String[] args) {
+    static void main(String[] args) {
         AnthropicChatModel chatModel = AnthropicChatModel.builder()
                 .modelName(App.CLAUDE_MODEL)
                 .apiKey(System.getenv("ANTHROPIC_API_KEY"))

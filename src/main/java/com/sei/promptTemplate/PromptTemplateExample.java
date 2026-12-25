@@ -1,4 +1,4 @@
-package com.sei;
+package com.sei.promptTemplate;
 
 import dev.langchain4j.model.anthropic.AnthropicChatModel;
 import dev.langchain4j.model.input.Prompt;
